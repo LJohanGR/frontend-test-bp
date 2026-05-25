@@ -1,0 +1,132 @@
+/* Navbar — 72px top bar */
+.bp-navbar {
+  height: 72px;
+  background: var(--depth-9);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--s-7);
+  border-bottom: 1px solid var(--border-dark);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-2);
+}
+
+.bp-nav-left {
+  display: flex;
+  align-items: center;
+  gap: var(--s-7);
+}
+
+.bp-logo-mark {
+  display: flex;
+  align-items: center;
+}
+.bp-logo-mark img {
+  width: 65%;
+  height: 95%;
+  fill: var(--accent);
+}
+.bp-logo-text {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--on-primary);
+  letter-spacing: -0.04em;
+}
+
+.bp-nav-tabs {
+  display: flex;
+  gap: var(--s-2);
+}
+
+.bp-nav-tab {
+  background: transparent;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  letter-spacing: var(--tr-sm);
+  color: var(--fg-inverse-2);
+  padding: var(--s-2) var(--s-4);
+  border-radius: var(--r-sm);
+  cursor: pointer;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.bp-nav-tab:hover {
+  background: var(--depth-7);
+  color: var(--on-primary);
+}
+
+.bp-nav-tab.active {
+  background: var(--depth-7);
+  color: var(--on-primary);
+}
+
+.bp-nav-right {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.bp-icon-btn {
+  background: transparent;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--fg-inverse-2);
+  transition: background 120ms ease;
+}
+
+.bp-icon-btn:hover {
+  background: var(--depth-7);
+}
+
+.bp-icon-btn svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+}
+
+.bp-profile {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  cursor: pointer;
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--r-sm);
+  transition: background 120ms ease;
+}
+
+.bp-profile:hover {
+  background: var(--depth-7);
+}
+
+.bp-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--r-pill);
+  background: var(--blue-p);
+  color: var(--on-primary);
+  font-family: var(--font-ui);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bp-profile span {
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--fg-inverse-2);
+  letter-spacing: var(--tr-sm);
+}
